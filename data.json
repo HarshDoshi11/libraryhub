@@ -1,0 +1,49 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Harsh Doshi",
+      "email": "topgames373@gmail.com",
+      "password": "harsh123"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "Death on the Nile",
+      "author": "Agatha Christie",
+      "category": "Mystery",
+      "available": true,
+      "pdfUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "cover": "https://m.media-amazon.com/images/I/81sFKDbcOcL._UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Harry Potter",
+      "author": "J.K. Rowling",
+      "category": "Fantasy",
+      "available": true,
+      "pdfUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "cover": "https://m.media-amazon.com/images/I/81q77Q39nEL._UF894,1000_QL80_.jpg"
+    },
+    {
+      "id": 3,
+      "title": "The Silent Patient",
+      "author": "Alex Michaelides",
+      "category": "Thriller",
+      "available": true,
+      "pdfUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "cover": "https://m.media-amazon.com/images/I/81JJPDNlxSL.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Diary of a Wimpy Kid",
+      "author": "Jeff Kinney",
+      "category": "Comedy",
+      "available": true,
+      "pdfUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "cover": "https://m.media-amazon.com/images/I/91Iw953zmOL.jpg"
+    }
+  ],
+  "loans": []
+}
